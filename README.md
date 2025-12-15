@@ -61,6 +61,16 @@ python poster_printer.py image.jpg -w 500 -O my_poster.pdf
 3. Use the overlap regions and corner marks for alignment
 4. Assemble left-to-right, top-to-bottom
 
+## Contributing
+
+Contributions are welcome! Feel free to:
+
+- Report bugs or suggest features via [Issues](https://github.com/p988744/poster-printer/issues)
+- Submit Pull Requests for improvements
+- Improve documentation or translations
+
+歡迎貢獻！您可以透過 Issue 回報問題或建議功能，也歡迎提交 Pull Request。
+
 ## License
 
-MIT
+[MIT](LICENSE)
